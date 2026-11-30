@@ -29,7 +29,7 @@
     }
     @keyframes dc-run {
       0% { stroke-dashoffset: 0; }
-      100% { stroke-dashoffset: -100; }
+      100% { stroke-dashoffset: -1920; }
     }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
@@ -55,7 +55,7 @@
   </g>
 
   <rect x="2" y="2" width="846" height="126" rx="14" fill="none" stroke="#9e6bff" stroke-width="2"/>
-  <rect class="dc-run" x="2" y="2" width="846" height="126" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="2" stroke-linecap="round" pathLength="100" stroke-dasharray="10 90"/>
+  <rect class="dc-run" x="2" y="2" width="846" height="126" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="2" stroke-linecap="round" stroke-dasharray="192 1728"/>
 
   <circle cx="72" cy="65" r="44" fill="#9e6bff" fill-opacity="0.2"/>
   <circle class="dc-ring" cx="72" cy="65" r="44" fill="none" stroke="#9e6bff" stroke-width="3"/>

@@ -41,20 +41,20 @@
   <g transform="translate(802 52) scale(0.6)"><path class="st-star st-star3" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
 
   <line x1="24" y1="76" x2="826" y2="76" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
-  <text class="st-t st-k" x="32" y="100">IMIĘ</text>
-  <text class="st-t st-v" x="380" y="100">347AZA (JANEK)</text>
+  <text class="st-t st-k" x="32" y="102">IMIĘ</text>
+  <text class="st-t st-v" x="380" y="102">347AZA (JANEK)</text>
   <line x1="24" y1="112" x2="826" y2="112" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
-  <text class="st-t st-k" x="32" y="136">RASA</text>
-  <text class="st-t st-v" x="380" y="136">SLIME-PROGRAMISTA</text>
+  <text class="st-t st-k" x="32" y="138">RASA</text>
+  <text class="st-t st-v" x="380" y="138">SLIME-PROGRAMISTA</text>
   <line x1="24" y1="148" x2="826" y2="148" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
-  <text class="st-t st-k" x="32" y="172">KLASA</text>
-  <text class="st-t st-v" x="380" y="172">TWÓRCA BOTÓW DISCORD</text>
+  <text class="st-t st-k" x="32" y="174">KLASA</text>
+  <text class="st-t st-v" x="380" y="174">TWÓRCA BOTÓW DISCORD</text>
   <line x1="24" y1="184" x2="826" y2="184" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
-  <text class="st-t st-k" x="32" y="208">GŁÓWNA UMIEJĘTNOŚĆ</text>
-  <text class="st-t st-v" x="380" y="208">PYTHON</text>
+  <text class="st-t st-k" x="32" y="210">GŁÓWNA UMIEJĘTNOŚĆ</text>
+  <text class="st-t st-v" x="380" y="210">PYTHON</text>
   <line x1="24" y1="220" x2="826" y2="220" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
-  <text class="st-t st-k" x="32" y="244">POZIOM</text>
-  <text class="st-t st-v" x="380" y="244">21</text>
+  <text class="st-t st-k" x="32" y="246">POZIOM</text>
+  <text class="st-t st-v" x="380" y="246">21</text>
   <line x1="24" y1="256" x2="826" y2="256" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
 
   <text class="st-t st-b" x="32" y="295">HP</text>
@@ -72,6 +72,6 @@
   </g>
 
   <g clip-path="url(#st-clip-panel)">
-    <polygon class="st-sweep" points="-150,0 -30,0 -90,340 -210,340" fill="#ffffff" fill-opacity="0.08"/>
+    <polygon class="st-sweep" points="-150,0 -30,0 -30,340 -150,340" fill="#ffffff" fill-opacity="0.08"/>
   </g>
 </svg>
