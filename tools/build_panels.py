@@ -86,7 +86,7 @@ def glass(p, x, y, w, h, rx=12):
     n = next(_ids)
     return (f'<clipPath id="{p}-g{n}"><rect width="{w}" height="{h}" rx="{rx}"/></clipPath>'
             f'<g clip-path="url(#{p}-g{n})"><use href="#{p}-bl" x="{-x}" y="{-y}"/>'
-            f'<rect width="{w}" height="{h}" fill="#000000" opacity=".45"/></g>')
+            f'<rect width="{w}" height="{h}" fill="#000000" opacity=".7"/></g>')
 
 
 def icon(name, x, y, size, p):
