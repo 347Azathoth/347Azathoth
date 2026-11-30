@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 110" role="img" aria-label="Głos Świata: Uwaga. Wykryto nowego odwiedzającego. Klasa: twórca botów Discord. Unikalna umiejętność: Python.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 110" role="img" aria-label="Głos Świata: Uwaga. Wykryto nowego odwiedzającego. Programista i community manager. Unikalna umiejętność: Python.">
   <title>Głos Świata - komunikat systemu</title>
   <defs>
     <filter id="wv-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
@@ -44,28 +44,28 @@
   <rect x="7" y="7" width="836" height="96" rx="10" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.15"/>
   <circle cx="50" cy="55" r="16" fill="#9e6bff" opacity="0.45" filter="url(#wv-glow)"/>
   <g transform="translate(50 55) scale(2.4)"><path class="wv-star" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
-  <text class="wv-lb" x="92" y="40" fill="#9e6bff">GŁOS ŚWIATA</text>
+  <text class="wv-lb" x="92" y="40" fill="#9e6bff">GLOS SWIATA</text>
   <g class="wv-msg wv-m1">
     <g clip-path="url(#wv-c1)">
-      <text class="wv-tx wv-ga wv-d1" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#9e6bff">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJĄCEGO.&gt;&gt;</text>
-      <text class="wv-tx wv-gb wv-d1" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#ffffff" fill-opacity="0.6">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJĄCEGO.&gt;&gt;</text>
-      <text class="wv-tx" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#ffffff">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJĄCEGO.&gt;&gt;</text>
+      <text class="wv-tx wv-ga wv-d1" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#9e6bff">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJACEGO.&gt;&gt;</text>
+      <text class="wv-tx wv-gb wv-d1" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#ffffff" fill-opacity="0.6">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJACEGO.&gt;&gt;</text>
+      <text class="wv-tx" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#ffffff">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJACEGO.&gt;&gt;</text>
     </g>
     <g class="wv-cur wv-cur1"><rect class="wv-blink" x="776" y="62" width="12" height="22" fill="#9e6bff"/></g>
   </g>
   <g class="wv-msg wv-m2" opacity="0">
     <g clip-path="url(#wv-c2)">
-      <text class="wv-tx wv-ga wv-d2" x="92" y="82" textLength="528" lengthAdjust="spacing" fill="#9e6bff">&lt;&lt;KLASA: TWÓRCA BOTÓW DISCORD.&gt;&gt;</text>
-      <text class="wv-tx wv-gb wv-d2" x="92" y="82" textLength="528" lengthAdjust="spacing" fill="#ffffff" fill-opacity="0.6">&lt;&lt;KLASA: TWÓRCA BOTÓW DISCORD.&gt;&gt;</text>
-      <text class="wv-tx" x="92" y="82" textLength="528" lengthAdjust="spacing" fill="#ffffff">&lt;&lt;KLASA: TWÓRCA BOTÓW DISCORD.&gt;&gt;</text>
+      <text class="wv-tx wv-ga wv-d2" x="92" y="82" textLength="528" lengthAdjust="spacingAndGlyphs" fill="#9e6bff">&lt;&lt;PROGRAMISTA · COMMUNITY MANAGER.&gt;&gt;</text>
+      <text class="wv-tx wv-gb wv-d2" x="92" y="82" textLength="528" lengthAdjust="spacingAndGlyphs" fill="#ffffff" fill-opacity="0.6">&lt;&lt;PROGRAMISTA · COMMUNITY MANAGER.&gt;&gt;</text>
+      <text class="wv-tx" x="92" y="82" textLength="528" lengthAdjust="spacingAndGlyphs" fill="#ffffff">&lt;&lt;PROGRAMISTA · COMMUNITY MANAGER.&gt;&gt;</text>
     </g>
     <g class="wv-cur wv-cur2"><rect class="wv-blink" x="628" y="62" width="12" height="22" fill="#9e6bff"/></g>
   </g>
   <g class="wv-msg wv-m3" opacity="0">
     <g clip-path="url(#wv-c3)">
-      <text class="wv-tx wv-ga wv-d3" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#9e6bff">&lt;&lt;UNIKALNA UMIEJĘTNOŚĆ: PYTHON.&gt;&gt;</text>
-      <text class="wv-tx wv-gb wv-d3" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#ffffff" fill-opacity="0.6">&lt;&lt;UNIKALNA UMIEJĘTNOŚĆ: PYTHON.&gt;&gt;</text>
-      <text class="wv-tx" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#ffffff">&lt;&lt;UNIKALNA UMIEJĘTNOŚĆ: PYTHON.&gt;&gt;</text>
+      <text class="wv-tx wv-ga wv-d3" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#9e6bff">&lt;&lt;UNIKALNA UMIEJETNOSC: PYTHON.&gt;&gt;</text>
+      <text class="wv-tx wv-gb wv-d3" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#ffffff" fill-opacity="0.6">&lt;&lt;UNIKALNA UMIEJETNOSC: PYTHON.&gt;&gt;</text>
+      <text class="wv-tx" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#ffffff">&lt;&lt;UNIKALNA UMIEJETNOSC: PYTHON.&gt;&gt;</text>
     </g>
     <g class="wv-cur wv-cur3"><rect class="wv-blink" x="644" y="62" width="12" height="22" fill="#9e6bff"/></g>
   </g>

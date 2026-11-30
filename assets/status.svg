@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 340" role="img" aria-label="Okno statusu: imię 347Aza (Janek), rasa slime-programista, klasa twórca botów Discord, główna umiejętność Python, poziom 21, paski HP i MP">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 340" role="img" aria-label="Okno statusu: imię 347Aza (Janek), rasa slime-programista, klasa programista i community manager, główna umiejętność Python, poziom 21, paski HP i MP">
   <title>Okno statusu</title>
   <style>
     .st-t { font-family: "Segoe UI", system-ui, -apple-system, "Noto Sans", "DejaVu Sans", Arial, sans-serif; font-weight: 700; letter-spacing: 2px; }
@@ -41,16 +41,16 @@
   <g transform="translate(802 52) scale(0.6)"><path class="st-star st-star3" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
 
   <line x1="24" y1="76" x2="826" y2="76" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
-  <text class="st-t st-k" x="32" y="102">IMIĘ</text>
+  <text class="st-t st-k" x="32" y="102">IMIE</text>
   <text class="st-t st-v" x="380" y="102">347AZA (JANEK)</text>
   <line x1="24" y1="112" x2="826" y2="112" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
   <text class="st-t st-k" x="32" y="138">RASA</text>
   <text class="st-t st-v" x="380" y="138">SLIME-PROGRAMISTA</text>
   <line x1="24" y1="148" x2="826" y2="148" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
   <text class="st-t st-k" x="32" y="174">KLASA</text>
-  <text class="st-t st-v" x="380" y="174">TWÓRCA BOTÓW DISCORD</text>
+  <text class="st-t st-v" x="380" y="174" textLength="440" lengthAdjust="spacingAndGlyphs">PROGRAMISTA · COMMUNITY MANAGER</text>
   <line x1="24" y1="184" x2="826" y2="184" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
-  <text class="st-t st-k" x="32" y="210">GŁÓWNA UMIEJĘTNOŚĆ</text>
+  <text class="st-t st-k" x="32" y="210">GLOWNA UMIEJETNOSC</text>
   <text class="st-t st-v" x="380" y="210">PYTHON</text>
   <line x1="24" y1="220" x2="826" y2="220" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
   <text class="st-t st-k" x="32" y="246">POZIOM</text>
