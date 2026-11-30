@@ -28,8 +28,8 @@ stars_svg = "\n".join(
     for x, y, s, c, d, dl in stars)
 
 svg = f'''<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 250" role="img" aria-label="347Aza, Janek, 21 lat. Programista, community manager, grafika i montaż, modele do Minecrafta.">
-  <title>347Aza - nagłówek profilu</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 250" role="img" aria-label="347Aza, Janek, age 21. Programmer, community manager, graphics and video editing, Minecraft models.">
+  <title>347Aza - profile header</title>
   <defs>
     <clipPath id="hd-clip"><circle cx="125" cy="125" r="85"/></clipPath>
     <clipPath id="hd-panel"><rect x="2" y="2" width="846" height="246" rx="14"/></clipPath>
@@ -61,11 +61,11 @@ svg = f'''<?xml version="1.0" encoding="UTF-8"?>
   <image x="40" y="40" width="170" height="170" preserveAspectRatio="xMidYMid slice" clip-path="url(#hd-clip)" href="data:image/jpeg;base64,{b64(avatar, "JPEG", quality=82, optimize=True)}"/>
   <circle cx="125" cy="125" r="85" fill="none" stroke="#9e6bff" stroke-width="3"/>
   <text class="hd-t" x="250" y="84" font-size="60" fill="#ffffff">347AZA</text>
-  <text class="hd-t" x="250" y="119" font-size="24" fill="#9e6bff">JANEK · 21 LAT</text>
+  <text class="hd-t" x="250" y="119" font-size="24" fill="#9e6bff">JANEK · AGE 21</text>
   <g fill="#ffffff" fill-opacity="0.85">
-    <text class="hd-r" x="250" y="152" textLength="480" lengthAdjust="spacingAndGlyphs">PROGRAMISTA · COMMUNITY MANAGER</text>
-    <text class="hd-r" x="250" y="181">GRAFIKA I MONTAŻ</text>
-    <text class="hd-r" x="250" y="210">MODELE DO MINECRAFTA</text>
+    <text class="hd-r" x="250" y="152" textLength="470" lengthAdjust="spacingAndGlyphs">PROGRAMMER · COMMUNITY MANAGER</text>
+    <text class="hd-r" x="250" y="181">GRAPHICS AND VIDEO EDITING</text>
+    <text class="hd-r" x="250" y="210">MINECRAFT MODELS</text>
   </g>
   <g transform="translate(790 200) scale(0.6)">
     <ellipse cx="0" cy="22" rx="52" ry="7" fill="#9e6bff" opacity="0.25"/>

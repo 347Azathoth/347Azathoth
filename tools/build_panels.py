@@ -1,10 +1,15 @@
-"""Składa panele z kwadratowymi kaflami: skills, tools, guilds, bots."""
+"""Builds the square-tile panels: skills, tools, guilds, bots.
+
+Every panel gets a texture made from the banner as its background; inner tiles
+show the same texture with a much stronger blur (frosted glass).
+"""
 import base64
 import io
+import itertools
 import re
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageFilter, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 ICONS = ROOT / "tools" / "icons"
@@ -13,10 +18,11 @@ OUT = ROOT / "assets"
 FONT = '"Segoe UI", system-ui, -apple-system, "Noto Sans", "DejaVu Sans", Arial, sans-serif'
 STAR = "M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z"
 BRAND = {"pterodactyl": "#10539F", "blockbench": "#1E93D9", "discord": "#5865F2"}
+_ids = itertools.count()
 
 CSS = """
 .P-h{font-family:FONT;font-weight:700;letter-spacing:3px;fill:#9e6bff;font-size:30px}
-.P-m{font-family:FONT;font-weight:600;letter-spacing:2px;fill:#ffffff;fill-opacity:.6;font-size:22px}
+.P-m{font-family:FONT;font-weight:600;letter-spacing:2px;fill:#ffffff;fill-opacity:.75;font-size:22px}
 .P-t{font-family:FONT;font-weight:700;letter-spacing:1px;fill:#ffffff;font-size:22px}
 .P-a{font-family:FONT;font-weight:700;letter-spacing:1px;fill:#9e6bff;font-size:22px}
 .P-b{font-family:FONT;font-weight:700;letter-spacing:1px;fill:#000000;font-size:22px}
@@ -42,8 +48,49 @@ def css(p):
     return "<style>" + CSS.replace("P-", p + "-").replace("FONT", FONT) + "</style>"
 
 
+def _jpeg(img, q):
+    buf = io.BytesIO()
+    img.save(buf, "JPEG", quality=q, optimize=True)
+    return base64.b64encode(buf.getvalue()).decode()
+
+
+def texture(h):
+    """Banner-based texture for a panel 850 x h: (lightly blurred, strongly blurred) as base64 JPEG."""
+    base = Image.open(OUT / "banner-static.png").convert("L").resize((850, 340), Image.LANCZOS)
+    canvas = Image.new("L", (850, h))
+    y, flip = 0, False
+    while y < h:
+        canvas.paste(ImageOps.flip(base) if flip else base, (0, y))
+        y, flip = y + 340, not flip
+    sharp = canvas.filter(ImageFilter.GaussianBlur(1.2))
+    blur = canvas.filter(ImageFilter.GaussianBlur(14)).resize((425, max(1, h // 2)), Image.BILINEAR)
+    return _jpeg(sharp, 50), _jpeg(blur, 60)
+
+
+def texture_defs(p, h):
+    """<defs> content: panel clip and the strongly blurred texture reused by tiles."""
+    _, blur = texture(h)
+    return (f'<clipPath id="{p}-pc"><rect x="2" y="2" width="846" height="{h - 4}" rx="14"/></clipPath>'
+            f'<image id="{p}-bl" width="850" height="{h}" preserveAspectRatio="none" href="data:image/jpeg;base64,{blur}"/>')
+
+
+def texture_bg(p, h):
+    """Panel background: lightly blurred texture, darkened."""
+    sharp, _ = texture(h)
+    return (f'<g clip-path="url(#{p}-pc)"><image width="850" height="{h}" preserveAspectRatio="none" href="data:image/jpeg;base64,{sharp}"/>'
+            f'<rect width="850" height="{h}" fill="#000000" opacity=".74"/></g>')
+
+
+def glass(p, x, y, w, h, rx=12):
+    """Frosted fill for an inner tile at panel position (x, y): the strongly blurred texture."""
+    n = next(_ids)
+    return (f'<clipPath id="{p}-g{n}"><rect width="{w}" height="{h}" rx="{rx}"/></clipPath>'
+            f'<g clip-path="url(#{p}-g{n})"><use href="#{p}-bl" x="{-x}" y="{-y}"/>'
+            f'<rect width="{w}" height="{h}" fill="#000000" opacity=".45"/></g>')
+
+
 def icon(name, x, y, size, p):
-    """Logo w oryginalnych kolorach, zawsze w kwadracie size x size."""
+    """Logo in its original colours, always in a size x size square, no backing plate."""
     raw = (ICONS / f"{name}.svg").read_text(encoding="utf-8")
     vb = re.search(r'viewBox="([^"]+)"', raw).group(1)
     inner = re.search(r"<svg[^>]*>(.*)</svg>", raw, re.S).group(1)
@@ -68,7 +115,7 @@ def rank(cx, y, n, total=5):
         if i < n:
             out.append(star(x, y, 0.8))
         else:
-            out.append(star(x, y, 0.8, "none", extra=' stroke="#ffffff" stroke-opacity=".3" stroke-width="1.5"'))
+            out.append(star(x, y, 0.8, "none", extra=' stroke="#ffffff" stroke-opacity=".4" stroke-width="1.5"'))
     return "".join(out)
 
 
@@ -80,8 +127,10 @@ def text(cls, x, y, s, fit=None, anchor="middle"):
 def frame(p, h, label, title, body, defs=""):
     return (
         f'<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 {h}" role="img" aria-label="{label}">\n'
-        f"<title>{title}</title>\n{css(p)}\n<defs>{defs}</defs>\n"
-        f'<rect x="2" y="2" width="846" height="{h - 4}" rx="14" fill="#000000" stroke="#9e6bff" stroke-width="2"/>\n'
+        f"<title>{title}</title>\n{css(p)}\n<defs>{defs}{texture_defs(p, h)}</defs>\n"
+        f'<rect x="2" y="2" width="846" height="{h - 4}" rx="14" fill="#000000"/>\n'
+        + texture_bg(p, h) + "\n"
+        f'<rect x="2" y="2" width="846" height="{h - 4}" rx="14" fill="none" stroke="#9e6bff" stroke-width="2"/>\n'
         f'<text class="{p}-h" x="24" y="52">{title.upper()}</text>\n'
         f'<rect x="24" y="64" width="802" height="2" fill="#9e6bff" opacity=".5"/>\n'
         + star(760, 38, 1.0, "#9e6bff", f"{p}-tw", 0.0)
@@ -92,27 +141,24 @@ def frame(p, h, label, title, body, defs=""):
 
 
 def tile(p, x, y, size, logo, name, i, fit=None, sub=None):
-    """Kwadratowy kafel: kwadratowe logo, nazwa, dodatek (ranga lub rola)."""
+    """Square tile: square logo, name, extra line (rank or role)."""
     plate = round(size * (0.46 if sub else 0.58))
     px = (size - plate) / 2
     top = 14 if sub else round((size - plate - 36) / 2)
-    logo = (lambda inner: lambda px_, _py, pl: inner(px_, top, pl))(logo)
     ny = top + plate + 28
     extra = sub(size / 2, ny) if sub else ""
     return (
         f'<g transform="translate({x} {y})"><g class="{p}-float" style="animation-delay:-{i * 0.75:.2f}s">'
-        f'<rect width="{size}" height="{size}" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#9e6bff" stroke-opacity=".7" stroke-width="1.5"/>'
+        + glass(p, x, y, size, size)
+        + f'<rect width="{size}" height="{size}" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#9e6bff" stroke-opacity=".7" stroke-width="1.5"/>'
         f'<rect class="{p}-hl" style="animation-delay:-{i}s" width="{size}" height="{size}" rx="12" fill="none" stroke="#9e6bff" stroke-width="3" opacity=".15"/>'
-        + logo(px, 14, plate) + text(f"{p}-t", size / 2, ny, name, fit) + extra + "</g></g>"
+        + logo(px, top, plate) + text(f"{p}-t", size / 2, ny, name, fit) + extra + "</g></g>"
     )
 
 
-def plate_icon(name, p):
-    """Logo na jasnej kwadratowej podkładce, żeby ciemne loga były widoczne."""
+def bare_icon(name, p):
     def f(px, py, plate):
-        pad = round(plate * 0.14)
-        return (f'<rect x="{px}" y="{py}" width="{plate}" height="{plate}" rx="12" fill="#ffffff"/>'
-                + icon(name, px + pad, py + pad, plate - 2 * pad, p))
+        return icon(name, px, py, plate, p)
     return f
 
 
@@ -134,50 +180,51 @@ def slime(p, x, y, s):
 
 
 def skills():
-    p, S, G = "sk", 149, 14
+    p, S, G = "sk", 149, 14.25
     b = []
     b.append(
         '<g transform="translate(24 84)">'
-        '<rect width="802" height="150" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#9e6bff" stroke-width="2"/>'
+        + glass(p, 24, 84, 802, 150)
+        + '<rect width="802" height="150" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#9e6bff" stroke-width="2"/>'
         '<rect x="6" y="6" width="790" height="138" rx="8" fill="none" stroke="#9e6bff" stroke-opacity=".6" stroke-width="1.5"/>'
-        '<rect x="20" y="20" width="110" height="110" rx="14" fill="#ffffff"/>' + icon("python", 34, 34, 82, p)
-        + f'<text class="{p}-t" x="154" y="62" style="font-size:38px;letter-spacing:3px">PYTHON</text>'
-        + "".join(star(166 + i * 30, 88, 1.2) for i in range(5))
-        + '<rect x="154" y="106" width="330" height="30" rx="6" fill="#9e6bff"/>'
-        + text(f"{p}-b", 319, 129, "UNIKALNA UMIEJĘTNOŚĆ", 300)
+        + icon("python", 24, 24, 102, p)
+        + f'<text class="{p}-t" x="150" y="62" style="font-size:38px;letter-spacing:3px">PYTHON</text>'
+        + "".join(star(162 + i * 30, 88, 1.2) for i in range(5))
+        + '<rect x="150" y="106" width="220" height="30" rx="6" fill="#9e6bff"/>'
+        + text(f"{p}-b", 260, 129, "UNIQUE SKILL")
         + star(560, 40, 1.0, "#ffffff", f"{p}-tw", 0.5) + star(620, 100, 0.8, "#9e6bff", f"{p}-tw", 2.2)
         + slime(p, 716, 112, 0.75)
         + f'<g clip-path="url(#{p}-clip)"><polygon class="{p}-shine" points="-250,0 -200,0 -280,150 -330,150" fill="#ffffff" opacity=".22"/></g></g>'
     )
     langs = [("javascript", "JAVASCRIPT", 4), ("typescript", "TYPESCRIPT", 4), ("html5", "HTML5", 3), ("css3", "CSS", 3), ("php", "PHP", 3)]
     infra = [("mysql", "MYSQL", 3), ("mariadb", "MARIADB", 3), ("pterodactyl", "PTERODACTYL", 4)]
-    b.append(f'<text class="{p}-m" x="24" y="272">JĘZYKI</text>')
+    b.append(f'<text class="{p}-m" x="24" y="272">LANGUAGES</text>')
     for i, (ic, nm, r) in enumerate(langs):
-        b.append(tile(p, 24 + i * (S + G), 284, S, plate_icon(ic, p), nm, i,
+        b.append(tile(p, 24 + i * (S + G), 284, S, bare_icon(ic, p), nm, i,
                       133 if len(nm) > 8 else None, lambda cx, ny, r=r: rank(cx, ny + 20, r)))
-    b.append(f'<text class="{p}-m" x="24" y="471">BAZY I HOSTING</text>')
+    b.append(f'<text class="{p}-m" x="24" y="471">DATABASES AND HOSTING</text>')
     for i, (ic, nm, r) in enumerate(infra):
-        b.append(tile(p, 24 + i * (S + G), 483, S, plate_icon(ic, p), nm, i + 5,
+        b.append(tile(p, 24 + i * (S + G), 483, S, bare_icon(ic, p), nm, i + 5,
                       133 if len(nm) > 8 else None, lambda cx, ny, r=r: rank(cx, ny + 20, r)))
     defs = f'<clipPath id="{p}-clip"><rect width="802" height="150" rx="12"/></clipPath>'
-    return frame(p, 656, "Umiejętności. Unikalna umiejętność: Python. Języki: JavaScript, TypeScript, HTML5, CSS, PHP. Bazy i hosting: MySQL, MariaDB, Pterodactyl.",
-                 "Umiejętności", "\n".join(b), defs)
+    return frame(p, 656, "Skills. Unique skill: Python. Languages: JavaScript, TypeScript, HTML5, CSS, PHP. Databases and hosting: MySQL, MariaDB, Pterodactyl.",
+                 "Skills", "\n".join(b), defs)
 
 
 def tools():
     p, S, G = "tl", 188, 16.67
     items = [("photoshop", "PHOTOSHOP", None), ("aftereffects", "AFTER EFFECTS", 166),
              ("premierepro", "PREMIERE PRO", 166), ("blockbench", "BLOCKBENCH", None)]
-    b = [tile(p, round(24 + i * (S + G), 1), 84, S, plate_icon(ic, p), nm, i * 2, fit)
+    b = [tile(p, round(24 + i * (S + G), 1), 84, S, bare_icon(ic, p), nm, i * 2, fit)
          for i, (ic, nm, fit) in enumerate(items)]
-    return frame(p, 296, "Narzędzia: Photoshop, After Effects, Premiere Pro oraz Blockbench.", "Narzędzia", "\n".join(b))
+    return frame(p, 296, "Tools: Photoshop, After Effects, Premiere Pro and Blockbench.", "Tools", "\n".join(b))
 
 
 def guilds():
     p, S, G = "gd", 188, 16.67
     items = [("fanth", "FANTH", "SP. Z O.O.", None, Image.LANCZOS),
              ("hodowlarp", "HODOWLARP", "DEVELOPER", None, Image.NEAREST),
-             ("fantasium", "FANTASIUM", "ZARZĄD", None, Image.LANCZOS),
+             ("fantasium", "FANTASIUM", "BOARD MEMBER", 166, Image.LANCZOS),
              ("naszeanime", "NASZEANIME", "ADMINISTRATOR", 166, Image.LANCZOS)]
     b = []
     for i, (f, nm, role, fit, rs) in enumerate(items):
@@ -190,15 +237,15 @@ def guilds():
 
         b.append(tile(p, round(24 + i * (S + G), 1), 84, S, logo, nm, i * 2, None,
                       lambda cx, ny, role=role, fit=fit: text(f"{p}-a", cx, ny + 28, role, fit)))
-    return frame(p, 296, "Gildie: Fanth sp. z o.o., HodowlaRP (developer), Fantasium (zarząd), NaszeAnime (administrator).", "Gildie", "\n".join(b))
+    return frame(p, 296, "Guilds: Fanth sp. z o.o., HodowlaRP (developer), Fantasium (board member), NaszeAnime (administrator).", "Guilds", "\n".join(b))
 
 
 def bots():
     p = "bt"
     names = [("HACAL", "PRZYSTANEK MELANCHOLIA"), ("347", ""), ("VELDOA", ""), ("HODOWLARP", ""), ("KRUL TEPES", ""), ("PARROT", "")]
-    b = [f'<text class="{p}-m" x="24" y="96">BOTY DISCORD, KTÓRE STWORZYŁEM LUB WSPÓŁTWORZYŁEM</text>']
+    b = [f'<text class="{p}-m" x="24" y="96">DISCORD BOTS I BUILT OR CO-CREATED</text>']
     for i, (n1, n2) in enumerate(names):
-        x, y = 24 + (i % 2) * 409, 114 + (i // 2) * 106
+        x, y = 24 + (i % 2) * 409, 112 + (i // 2) * 106
         direction = "reverse" if i % 2 else "normal"
         robot = (
             f'<circle class="{p}-spin" style="animation-duration:{24 + i * 4}s;animation-direction:{direction}" cx="46" cy="46" r="34" fill="none" stroke="#9e6bff" stroke-width="1.5" stroke-dasharray="5 8" opacity=".8"/>'
@@ -213,10 +260,11 @@ def bots():
             txt = text(f"{p}-t", 96, 54, n1, None, "start")
         b.append(
             f'<g transform="translate({x} {y})"><g class="{p}-float" style="animation-delay:-{i}s">'
-            '<rect width="393" height="92" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#9e6bff" stroke-opacity=".7" stroke-width="1.5"/>'
+            + glass(p, x, y, 393, 92)
+            + '<rect width="393" height="92" rx="12" fill="#ffffff" fill-opacity=".05" stroke="#9e6bff" stroke-opacity=".7" stroke-width="1.5"/>'
             + robot + txt + "</g></g>"
         )
-    return frame(p, 444, "Boty Discord, które stworzyłem lub współtworzyłem: Hacal - Przystanek Melancholia, 347, Veldoa, HodowlaRP, Krul Tepes, Parrot.", "Przywołane sługi", "\n".join(b))
+    return frame(p, 440, "Discord bots I built or co-created: Hacal - Przystanek Melancholia, 347, Veldoa, HodowlaRP, Krul Tepes, Parrot.", "Summoned servants", "\n".join(b))
 
 
 if __name__ == "__main__":

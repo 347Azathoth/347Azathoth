@@ -19,11 +19,11 @@ def small_caps(text: str) -> str:
 
 TEMPLATE = """\
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="347Aza, Janek, 21 lat. Programista, community manager, grafika i montaż, modele do Minecrafta.">
+  <img src="assets/header.svg" width="100%" alt="347Aza, Janek, age 21. Programmer, community manager, graphics and video editing, Minecraft models.">
 </p>
 
 <p align="center">
-  <img src="assets/world-voice.svg" width="100%" alt="Głos Świata: Uwaga. Wykryto nowego odwiedzającego. Programista i community manager. Unikalna umiejętność: Python.">
+  <img src="assets/world-voice.svg" width="100%" alt="World Voice: Notice. New visitor detected. Programmer and community manager. Unique skill: Python.">
 </p>
 
 
@@ -32,7 +32,7 @@ TEMPLATE = """\
 ## {{Status}}
 
 <p align="center">
-  <img src="assets/status.svg" width="100%" alt="Okno statusu. Imię: 347Aza (Janek). Rasa: slime-programista. Programista i community manager. Główna umiejętność: Python. Poziom: 21.">
+  <img src="assets/status.svg" width="100%" alt="Status window. Name: 347Aza (Janek). Race: slime programmer. Class: programmer and community manager. Main skill: Python. Level: 21.">
 </p>
 
 <p align="center">
@@ -43,30 +43,30 @@ TEMPLATE = """\
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-## {{Umiejętności}}
+## {{Skills}}
 
 <p align="center">
-  <img src="assets/skills.svg" width="100%" alt="Umiejętności. Unikalna umiejętność: Python. Języki: JavaScript, TypeScript, HTML5, CSS, PHP. Bazy i hosting: MySQL, MariaDB, Pterodactyl.">
+  <img src="assets/skills.svg" width="100%" alt="Skills. Unique skill: Python. Languages: JavaScript, TypeScript, HTML5, CSS, PHP. Databases and hosting: MySQL, MariaDB, Pterodactyl.">
 </p>
 
-## {{Narzędzia}}
+## {{Tools}}
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Narzędzia: Photoshop, After Effects, Premiere Pro, Blockbench.">
+  <img src="assets/tools.svg" width="100%" alt="Tools: Photoshop, After Effects, Premiere Pro, Blockbench.">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-## {{Przywołane sługi}}
+## {{Summoned servants}}
 
 <p align="center">
-  <img src="assets/bots.svg" width="100%" alt="Boty Discord, które stworzyłem lub współtworzyłem: Hacal - Przystanek Melancholia, 347, Veldoa, HodowlaRP, Krul Tepes, Parrot.">
+  <img src="assets/bots.svg" width="100%" alt="Discord bots I built or co-created: Hacal - Przystanek Melancholia, 347, Veldoa, HodowlaRP, Krul Tepes, Parrot.">
 </p>
 
-## {{Gildie}}
+## {{Guilds}}
 
 <p align="center">
-  <img src="assets/guilds.svg" width="100%" alt="Fanth sp. z o.o., HodowlaRP (developer), Fantasium (zarząd), NaszeAnime (administrator).">
+  <img src="assets/guilds.svg" width="100%" alt="Fanth sp. z o.o., HodowlaRP (developer), Fantasium (board member), NaszeAnime (administrator).">
 </p>
 
 <p align="center">
@@ -76,13 +76,13 @@ TEMPLATE = """\
   <a href="https://naszeanime.pl">{{NaszeAnime}}</a>
 </p>
 
-<p align="center">{{Kontakt}}: <a href="mailto:347aza@fanth.pl">347aza@fanth.pl</a></p>
+<p align="center">{{Contact}}: <a href="mailto:347aza@fanth.pl">347aza@fanth.pl</a></p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Dzięki za odwiedziny. 347Aza, Janek.">
+  <img src="assets/footer.svg" width="100%" alt="Thanks for visiting. 347Aza, Janek.">
 </p>
 
-<p align="center"><sub>{{Klimat inspirowany serią}} That Time I Got Reincarnated as a Slime. {{Projekt fanowski, panele i slime są własne.}}<br>{{Loga technologii i stron są znakami towarowymi swoich właścicieli i pokazują tylko to, czego używam i gdzie działam.}}</sub></p>
+<p align="center"><sub>{{Vibe inspired by}} That Time I Got Reincarnated as a Slime. {{A fan project, the panels and the slime are my own.}}<br>{{Technology and site logos are trademarks of their owners and only show what I use and where I work.}}</sub></p>
 """
 
 
