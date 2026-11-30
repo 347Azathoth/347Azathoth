@@ -8,7 +8,7 @@
 @keyframes dv-run{0%{stroke-dashoffset:140}75%,100%{stroke-dashoffset:-850}}
 @keyframes dv-spin{0%{transform:rotate(0deg) scale(1)}50%{transform:rotate(90deg) scale(1.25)}100%{transform:rotate(180deg) scale(1)}}
 @keyframes dv-tw{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.7);opacity:.45}}
-@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+
 </style>
 <defs>
 <pattern id="dv-link" width="34" height="44" patternUnits="userSpaceOnUse">

@@ -46,7 +46,6 @@ svg = f'''<?xml version="1.0" encoding="UTF-8"?>
     @keyframes hd-twinkle {{ 0%, 40%, 100% {{ opacity: 1; transform: scale(1); }} 70% {{ opacity: 0.35; transform: scale(0.55); }} }}
     @keyframes hd-breathe {{ 0%, 55%, 100% {{ transform: scale(1, 1); }} 28% {{ transform: scale(1.05, 0.95); }} }}
     @keyframes hd-blink {{ 0%, 91%, 100% {{ transform: scaleY(1); }} 95% {{ transform: scaleY(0.1); }} }}
-    @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; }} }}
   </style>
   <rect x="2" y="2" width="846" height="246" rx="14" fill="#000000"/>
   <g clip-path="url(#hd-panel)">

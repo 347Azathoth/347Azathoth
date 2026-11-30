@@ -25,7 +25,7 @@
       0% { transform: translateX(0px); }
       40%, 100% { transform: translateX(1150px); }
     }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    
   </style>
   <defs>
     <clipPath id="st-clip-panel"><rect x="3" y="3" width="844" height="334" rx="13"/></clipPath>

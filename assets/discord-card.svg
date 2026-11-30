@@ -31,7 +31,7 @@
       0% { stroke-dashoffset: 0; }
       100% { stroke-dashoffset: -1920; }
     }
-    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    
   </style>
   <defs>
     <clipPath id="dc-clip-panel"><rect x="3" y="3" width="844" height="124" rx="13"/></clipPath>
