@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 110" role="img" aria-label="Głos Świata: Uwaga. Wykryto nowego odwiedzającego. Klasa: twórca botów Discord. Unikalna umiejętność: Python.">
+  <title>Głos Świata - komunikat systemu</title>
+  <defs>
+    <filter id="wv-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="wv-c1"><rect class="wv-clip wv-clip1" x="84" y="54" width="692" height="40"/></clipPath>
+    <clipPath id="wv-c2"><rect class="wv-clip wv-clip2" x="84" y="54" width="544" height="40"/></clipPath>
+    <clipPath id="wv-c3"><rect class="wv-clip wv-clip3" x="84" y="54" width="560" height="40"/></clipPath>
+  </defs>
+  <style>
+    .wv-lb { font-family: 'Segoe UI', system-ui, -apple-system, 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 22px; font-weight: 700; letter-spacing: 3px; }
+    .wv-tx { font-family: 'Segoe UI', system-ui, -apple-system, 'Noto Sans', 'DejaVu Sans', Arial, sans-serif; font-size: 24px; font-weight: 600; letter-spacing: 2px; }
+    .wv-star { transform-box: fill-box; transform-origin: 50% 50%; animation: wv-pulse 2.6s ease-in-out infinite; }
+    .wv-msg { animation: wv-show 15s linear infinite; }
+    .wv-clip { transform-box: fill-box; transform-origin: 0% 50%; animation: wv-type 15s linear infinite; }
+    .wv-cur { animation-duration: 15s; animation-iteration-count: infinite; }
+    .wv-blink { animation: wv-blink 1s linear infinite; }
+    .wv-ga { animation: wv-glitch-a 15s linear infinite; }
+    .wv-gb { animation: wv-glitch-b 15s linear infinite; }
+    .wv-m1 { animation-delay: -1.5s; }
+    .wv-d1 { animation-delay: -1.5s; }
+    .wv-clip1 { animation-delay: -1.5s; animation-timing-function: steps(41, end); }
+    .wv-cur1 { animation-name: wv-cur1; animation-delay: -1.5s; animation-timing-function: steps(41, end); }
+    @keyframes wv-cur1 { 0% { transform: translateX(-676px); } 10%, 100% { transform: translateX(0px); } }
+    .wv-m2 { animation-delay: -11.5s; }
+    .wv-d2 { animation-delay: -11.5s; }
+    .wv-clip2 { animation-delay: -11.5s; animation-timing-function: steps(32, end); }
+    .wv-cur2 { animation-name: wv-cur2; animation-delay: -11.5s; animation-timing-function: steps(32, end); }
+    @keyframes wv-cur2 { 0% { transform: translateX(-528px); } 10%, 100% { transform: translateX(0px); } }
+    .wv-m3 { animation-delay: -6.5s; }
+    .wv-d3 { animation-delay: -6.5s; }
+    .wv-clip3 { animation-delay: -6.5s; animation-timing-function: steps(33, end); }
+    .wv-cur3 { animation-name: wv-cur3; animation-delay: -6.5s; animation-timing-function: steps(33, end); }
+    @keyframes wv-cur3 { 0% { transform: translateX(-544px); } 10%, 100% { transform: translateX(0px); } }
+    @keyframes wv-pulse { 0%, 30%, 100% { opacity: 1; transform: scale(1); } 65% { opacity: 0.5; transform: scale(0.72); } }
+    @keyframes wv-show { 0%, 33.33% { opacity: 1; } 33.34%, 100% { opacity: 0; } }
+    @keyframes wv-type { 0% { transform: scaleX(0); } 10%, 100% { transform: scaleX(1); } }
+    @keyframes wv-blink { 0%, 55% { opacity: 1; } 56%, 99% { opacity: 0.1; } 100% { opacity: 1; } }
+    @keyframes wv-glitch-a { 0%, 31.8% { transform: translate(0px, 0px); } 31.9%, 32.5% { transform: translate(-5px, -2px); } 32.6%, 33.3% { transform: translate(4px, 2px); } 33.4%, 100% { transform: translate(0px, 0px); } }
+    @keyframes wv-glitch-b { 0%, 31.8% { transform: translate(0px, 0px); } 31.9%, 32.5% { transform: translate(5px, 2px); } 32.6%, 33.3% { transform: translate(-4px, -2px); } 33.4%, 100% { transform: translate(0px, 0px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="2" y="2" width="846" height="106" rx="14" fill="#000000" stroke="#9e6bff" stroke-width="2"/>
+  <rect x="7" y="7" width="836" height="96" rx="10" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.15"/>
+  <circle cx="50" cy="55" r="16" fill="#9e6bff" opacity="0.45" filter="url(#wv-glow)"/>
+  <g transform="translate(50 55) scale(2.4)"><path class="wv-star" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
+  <text class="wv-lb" x="92" y="40" fill="#9e6bff">GŁOS ŚWIATA</text>
+  <g class="wv-msg wv-m1">
+    <g clip-path="url(#wv-c1)">
+      <text class="wv-tx wv-ga wv-d1" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#9e6bff">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJĄCEGO.&gt;&gt;</text>
+      <text class="wv-tx wv-gb wv-d1" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#ffffff" fill-opacity="0.6">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJĄCEGO.&gt;&gt;</text>
+      <text class="wv-tx" x="92" y="82" textLength="676" lengthAdjust="spacing" fill="#ffffff">&lt;&lt;UWAGA. WYKRYTO NOWEGO ODWIEDZAJĄCEGO.&gt;&gt;</text>
+    </g>
+    <g class="wv-cur wv-cur1"><rect class="wv-blink" x="776" y="62" width="12" height="22" fill="#9e6bff"/></g>
+  </g>
+  <g class="wv-msg wv-m2" opacity="0">
+    <g clip-path="url(#wv-c2)">
+      <text class="wv-tx wv-ga wv-d2" x="92" y="82" textLength="528" lengthAdjust="spacing" fill="#9e6bff">&lt;&lt;KLASA: TWÓRCA BOTÓW DISCORD.&gt;&gt;</text>
+      <text class="wv-tx wv-gb wv-d2" x="92" y="82" textLength="528" lengthAdjust="spacing" fill="#ffffff" fill-opacity="0.6">&lt;&lt;KLASA: TWÓRCA BOTÓW DISCORD.&gt;&gt;</text>
+      <text class="wv-tx" x="92" y="82" textLength="528" lengthAdjust="spacing" fill="#ffffff">&lt;&lt;KLASA: TWÓRCA BOTÓW DISCORD.&gt;&gt;</text>
+    </g>
+    <g class="wv-cur wv-cur2"><rect class="wv-blink" x="628" y="62" width="12" height="22" fill="#9e6bff"/></g>
+  </g>
+  <g class="wv-msg wv-m3" opacity="0">
+    <g clip-path="url(#wv-c3)">
+      <text class="wv-tx wv-ga wv-d3" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#9e6bff">&lt;&lt;UNIKALNA UMIEJĘTNOŚĆ: PYTHON.&gt;&gt;</text>
+      <text class="wv-tx wv-gb wv-d3" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#ffffff" fill-opacity="0.6">&lt;&lt;UNIKALNA UMIEJĘTNOŚĆ: PYTHON.&gt;&gt;</text>
+      <text class="wv-tx" x="92" y="82" textLength="544" lengthAdjust="spacing" fill="#ffffff">&lt;&lt;UNIKALNA UMIEJĘTNOŚĆ: PYTHON.&gt;&gt;</text>
+    </g>
+    <g class="wv-cur wv-cur3"><rect class="wv-blink" x="644" y="62" width="12" height="22" fill="#9e6bff"/></g>
+  </g>
+</svg>

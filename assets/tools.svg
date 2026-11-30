@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 250" role="img" aria-label="Narzędzia: Photoshop, After Effects, Premiere Pro oraz Blockbench do modeli do Minecrafta.">
+<title>Narzędzia</title>
+<style>.tl-t{font-family:"Segoe UI", system-ui, -apple-system, "Noto Sans", "DejaVu Sans", Arial, sans-serif;font-weight:700;letter-spacing:2px;fill:#ffffff}.tl-h{font-family:"Segoe UI", system-ui, -apple-system, "Noto Sans", "DejaVu Sans", Arial, sans-serif;font-weight:700;letter-spacing:3px;fill:#9e6bff}.tl-m{font-family:"Segoe UI", system-ui, -apple-system, "Noto Sans", "DejaVu Sans", Arial, sans-serif;font-weight:600;letter-spacing:2px;fill:#ffffff;fill-opacity:0.6}.tl-big{font-family:"Segoe UI", system-ui, -apple-system, "Noto Sans", "DejaVu Sans", Arial, sans-serif;font-weight:700;fill:#ffffff}.tl-hl{animation:tl-hl 8s ease-in-out infinite}.tl-tw{transform-box:fill-box;transform-origin:50% 50%;animation:tl-tw 3.8s ease-in-out infinite}@keyframes tl-hl{0%,30%,100%{opacity:0.15}8%,20%{opacity:1}}@keyframes tl-tw{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(0.65);opacity:0.4}}@media (prefers-reduced-motion: reduce){*{animation:none !important}}</style>
+<rect x="2" y="2" width="846" height="246" rx="14" fill="#000000" stroke="#9e6bff" stroke-width="2"/><rect x="8" y="8" width="834" height="234" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+<text class="tl-h" x="24" y="52" font-size="30">NARZĘDZIA</text>
+<g transform="translate(560,40) scale(0.7)"><path class="tl-tw" style="animation-delay:0.0s" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#ffffff"/></g>
+<g transform="translate(650,28) scale(1.0)"><path class="tl-tw" style="animation-delay:0.9s" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
+<g transform="translate(730,46) scale(0.6)"><path class="tl-tw" style="animation-delay:1.8s" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
+<g transform="translate(800,34) scale(0.9)"><path class="tl-tw" style="animation-delay:2.7s" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#ffffff"/></g>
+<g transform="translate(24,68)">
+<rect x="0" y="0" width="193" height="126" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+<rect class="tl-hl" style="animation-delay:0s" x="0" y="0" width="193" height="126" rx="10" fill="none" stroke="#9e6bff" stroke-width="3" opacity="0.15"/>
+<rect x="54.5" y="10" width="84" height="64" rx="8" fill="none" stroke="#ffffff" stroke-width="2"/>
+<text class="tl-big" x="96.5" y="59" font-size="48" text-anchor="middle">Ps</text>
+<text class="tl-t" x="96.5" y="108" font-size="22" text-anchor="middle">PHOTOSHOP</text>
+</g>
+<g transform="translate(227,68)">
+<rect x="0" y="0" width="193" height="126" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+<rect class="tl-hl" style="animation-delay:2s" x="0" y="0" width="193" height="126" rx="10" fill="none" stroke="#9e6bff" stroke-width="3" opacity="0.15"/>
+<rect x="54.5" y="10" width="84" height="64" rx="8" fill="none" stroke="#ffffff" stroke-width="2"/>
+<text class="tl-big" x="96.5" y="59" font-size="48" text-anchor="middle">Ae</text>
+<text class="tl-t" x="96.5" y="108" font-size="22" text-anchor="middle" textLength="177" lengthAdjust="spacingAndGlyphs">AFTER EFFECTS</text>
+</g>
+<g transform="translate(430,68)">
+<rect x="0" y="0" width="193" height="126" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+<rect class="tl-hl" style="animation-delay:4s" x="0" y="0" width="193" height="126" rx="10" fill="none" stroke="#9e6bff" stroke-width="3" opacity="0.15"/>
+<rect x="54.5" y="10" width="84" height="64" rx="8" fill="none" stroke="#ffffff" stroke-width="2"/>
+<text class="tl-big" x="96.5" y="59" font-size="48" text-anchor="middle">Pr</text>
+<text class="tl-t" x="96.5" y="108" font-size="22" text-anchor="middle" textLength="177" lengthAdjust="spacingAndGlyphs">PREMIERE PRO</text>
+</g>
+<g transform="translate(633,68)">
+<rect x="0" y="0" width="193" height="126" rx="10" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.3" stroke-width="1.5"/>
+<rect class="tl-hl" style="animation-delay:6s" x="0" y="0" width="193" height="126" rx="10" fill="none" stroke="#9e6bff" stroke-width="3" opacity="0.15"/>
+<path transform="translate(66.5,12) scale(2.5000)" d="M23.651 3.277c-.25.002-1.009.057-3.47.226l-9.113.627c-3.044.208-2.743.18-2.888.27-.163.102-.254.274-.308.58-.451 2.177-.812 3.74-1.104 5.007-.015.04-.046.178-.07.306-.038.218-.037.239.012.307.105.144.23.176 1.14.294 4.78.63 8.905 1.164 13.412 1.765.931.124.948.125.99.022.032-.081.091-.36.207-.971.476-2.468 1.03-5.366 1.433-7.42.126-.642.132-.712.069-.82a.507.507 0 0 0-.153-.153c-.04-.024-.007-.042-.157-.04zM5.65 11.31c-.161.025-1.416.205-2.79.4-1.373.194-2.554.374-2.624.399-.21.076-.294.285-.194.478.062.12.215.19.7.324.065.018.15.043.19.056 4.54 1.274 9.338 2.68 13.583 3.888.238.071.563.197.77.197.157-.042 1.053-.484 3.082-1.505 1.649-.83 3.022-1.53 3.052-1.555.113-.099.173-.31.113-.402-.012-.018-.173-.055-.357-.082-3.949-.579-8.122-1.19-11.684-1.71-2.014-.29-2.635-.384-2.804-.422a3.329 3.329 0 0 0-.647-.09 2.254 2.254 0 0 0-.39.024zM4.32 14.55h-.016c-.054.011-1.122 2.303-1.122 2.407 0 .107.076.238.168.287.101.055.165.056.312.005.445-.139.918-.293 1.36-.425 1.316-.395 1.337-.403 1.477-.549.115-.12.328-.562.39-.811a.803.803 0 0 1 .057-.154c.02-.035.03-.065.024-.065-.768-.198-1.565-.415-2.292-.614a2.947 2.947 0 0 0-.358-.081zm13.52 1.843c-.07.04-.271.155-.448.254-.481.291-.937.593-1.446.833-.413.259-.594.315-.801.248a9.005 9.005 0 0 0-.786-.204.076.076 0 0 0-.067.05c-.23.643-.507 1.395-.74 2.053-.086.232-.236.767-.234.832.002.064.142.196.25.236a.551.551 0 0 0 .231.027c1.257-.51 2.215-1.15 3.284-1.71.327-.171.447-.29.494-.492.094-.407.182-.808.269-1.2.183-.812.194-.888.148-.961a.038.038 0 0 0-.035-.02c-.054.012-.08.036-.118.054z" fill="#ffffff"/>
+<text class="tl-t" x="96.5" y="108" font-size="22" text-anchor="middle">BLOCKBENCH</text>
+</g>
+<text class="tl-m" x="826" y="228" font-size="22" text-anchor="end">MODELE DO MINECRAFTA</text>
+<rect x="24" y="220" width="470" height="2" fill="#9e6bff" opacity="0.5"/>
+</svg>

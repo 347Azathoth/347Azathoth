@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 340" role="img" aria-label="Okno statusu: imię 347Aza (Janek), rasa slime-programista, klasa twórca botów Discord, główna umiejętność Python, poziom 21, paski HP i MP">
+  <title>Okno statusu</title>
+  <style>
+    .st-t { font-family: "Segoe UI", system-ui, -apple-system, "Noto Sans", "DejaVu Sans", Arial, sans-serif; font-weight: 700; letter-spacing: 2px; }
+    .st-h { font-size: 30px; letter-spacing: 3px; fill: #9e6bff; }
+    .st-k { font-size: 24px; font-weight: 600; fill: #ffffff; fill-opacity: 0.6; }
+    .st-v { font-size: 24px; fill: #ffffff; }
+    .st-b { font-size: 22px; fill: #9e6bff; }
+    .st-star { transform-box: fill-box; transform-origin: 50% 50%; animation: st-twinkle 3.6s ease-in-out infinite; }
+    .st-star2 { animation-delay: 1.2s; }
+    .st-star3 { animation-delay: 2.4s; }
+    .st-sheen { animation: st-sheen 4.5s ease-in-out infinite; }
+    .st-sheen2 { animation-delay: 0.8s; }
+    .st-sweep { animation: st-sweep 8s ease-in-out infinite; }
+    @keyframes st-twinkle {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(0.65); opacity: 0.45; }
+    }
+    @keyframes st-sheen {
+      0% { transform: translateX(0px); }
+      55%, 100% { transform: translateX(420px); }
+    }
+    @keyframes st-sweep {
+      0% { transform: translateX(0px); }
+      40%, 100% { transform: translateX(1150px); }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="st-clip-panel"><rect x="3" y="3" width="844" height="334" rx="13"/></clipPath>
+    <clipPath id="st-clip-hp"><rect x="84" y="276" width="277" height="22" rx="11"/></clipPath>
+    <clipPath id="st-clip-mp"><rect x="492" y="276" width="228" height="22" rx="11"/></clipPath>
+  </defs>
+  <rect x="2" y="2" width="846" height="336" rx="14" fill="#000000" stroke="#9e6bff" stroke-width="2"/>
+  <rect x="8" y="8" width="834" height="324" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+
+  <g transform="translate(44 42) scale(1.4)"><path class="st-star" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
+  <text class="st-t st-h" x="70" y="53">OKNO STATUSU</text>
+  <g transform="translate(772 34) scale(0.9)"><path class="st-star st-star2" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#ffffff"/></g>
+  <g transform="translate(802 52) scale(0.6)"><path class="st-star st-star3" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
+
+  <line x1="24" y1="76" x2="826" y2="76" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text class="st-t st-k" x="32" y="100">IMIĘ</text>
+  <text class="st-t st-v" x="380" y="100">347AZA (JANEK)</text>
+  <line x1="24" y1="112" x2="826" y2="112" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text class="st-t st-k" x="32" y="136">RASA</text>
+  <text class="st-t st-v" x="380" y="136">SLIME-PROGRAMISTA</text>
+  <line x1="24" y1="148" x2="826" y2="148" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text class="st-t st-k" x="32" y="172">KLASA</text>
+  <text class="st-t st-v" x="380" y="172">TWÓRCA BOTÓW DISCORD</text>
+  <line x1="24" y1="184" x2="826" y2="184" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text class="st-t st-k" x="32" y="208">GŁÓWNA UMIEJĘTNOŚĆ</text>
+  <text class="st-t st-v" x="380" y="208">PYTHON</text>
+  <line x1="24" y1="220" x2="826" y2="220" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+  <text class="st-t st-k" x="32" y="244">POZIOM</text>
+  <text class="st-t st-v" x="380" y="244">21</text>
+  <line x1="24" y1="256" x2="826" y2="256" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1"/>
+
+  <text class="st-t st-b" x="32" y="295">HP</text>
+  <rect x="84" y="276" width="326" height="22" rx="11" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="84" y="276" width="277" height="22" rx="11" fill="#9e6bff"/>
+  <g clip-path="url(#st-clip-hp)">
+    <polygon class="st-sheen" points="24,276 60,276 48,298 12,298" fill="#ffffff" fill-opacity="0.55"/>
+  </g>
+
+  <text class="st-t st-b" x="440" y="295">MP</text>
+  <rect x="492" y="276" width="326" height="22" rx="11" fill="#ffffff" fill-opacity="0.12"/>
+  <rect x="492" y="276" width="228" height="22" rx="11" fill="#9e6bff"/>
+  <g clip-path="url(#st-clip-mp)">
+    <polygon class="st-sheen st-sheen2" points="432,276 468,276 456,298 420,298" fill="#ffffff" fill-opacity="0.55"/>
+  </g>
+
+  <g clip-path="url(#st-clip-panel)">
+    <polygon class="st-sweep" points="-150,0 -30,0 -90,340 -210,340" fill="#ffffff" fill-opacity="0.08"/>
+  </g>
+</svg>

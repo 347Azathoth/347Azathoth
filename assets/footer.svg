@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 170" role="img" aria-label="Stopka profilu: śpiący slime, napis Dzięki za odwiedziny, 347Aza Janek">
+<title>Dzięki za odwiedziny</title>
+<style>
+.ft-t{font-family:"Segoe UI",system-ui,-apple-system,"Noto Sans","DejaVu Sans",Arial,sans-serif;font-weight:700;letter-spacing:3px}
+.ft-breath{transform-box:fill-box;transform-origin:50% 100%;animation:ft-breath 5s ease-in-out infinite}
+.ft-z{animation:ft-z 6s ease-in-out infinite}
+.ft-z2{animation-delay:.8s}
+.ft-z3{animation-delay:1.6s}
+.ft-star{transform-box:fill-box;transform-origin:50% 50%;animation:ft-tw 4s ease-in-out infinite}
+.ft-moon{animation:ft-moon 8s ease-in-out infinite}
+@keyframes ft-breath{0%,100%{transform:scale(1,1)}50%{transform:scale(1.05,.95)}}
+@keyframes ft-z{0%{transform:translate(0,0);opacity:1}55%{transform:translate(8px,-14px);opacity:0}56%{transform:translate(-4px,8px);opacity:0}80%,100%{transform:translate(0,0);opacity:1}}
+@keyframes ft-tw{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.6);opacity:.4}}
+@keyframes ft-moon{0%,100%{opacity:.9}50%{opacity:.65}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs>
+<path id="ft-s" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z"/>
+</defs>
+<rect x="2" y="2" width="846" height="166" rx="14" fill="#000000" stroke="#9e6bff" stroke-width="2"/>
+<rect x="8" y="8" width="834" height="154" rx="10" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.15"/>
+<path class="ft-moon" d="M770 30A26 26 0 1 0 796 68A30 30 0 0 1 770 30Z" fill="#ffffff" opacity="0.9"/>
+<g transform="translate(330 32)"><use href="#ft-s" class="ft-star" fill="#ffffff"/></g>
+<g transform="translate(560 34) scale(0.7)"><use href="#ft-s" class="ft-star" fill="#9e6bff" style="animation-delay:.9s"/></g>
+<g transform="translate(676 44) scale(0.8)"><use href="#ft-s" class="ft-star" fill="#ffffff" style="animation-delay:1.7s"/></g>
+<g transform="translate(612 130) scale(0.9)"><use href="#ft-s" class="ft-star" fill="#9e6bff" style="animation-delay:2.4s"/></g>
+<g transform="translate(724 116) scale(0.6)"><use href="#ft-s" class="ft-star" fill="#ffffff" style="animation-delay:.5s"/></g>
+<g transform="translate(808 132)"><use href="#ft-s" class="ft-star" fill="#9e6bff" style="animation-delay:3.1s"/></g>
+<g transform="translate(262 142) scale(0.6)"><use href="#ft-s" class="ft-star" fill="#ffffff" style="animation-delay:1.3s"/></g>
+<g transform="translate(110 128) scale(1 0.8)">
+<ellipse cx="0" cy="22" rx="52" ry="7" fill="#9e6bff" opacity="0.25"/>
+<g class="ft-breath">
+<path d="M-60 0C-60-50-30-78 0-78C30-78 60-50 60 0C60 14 40 20 0 20C-40 20-60 14-60 0Z" fill="#9e6bff" fill-opacity="0.85" stroke="#9e6bff" stroke-width="3"/>
+<ellipse cx="-24" cy="-50" rx="12" ry="6" transform="rotate(-30 -24 -50)" fill="#ffffff" opacity="0.9"/>
+<circle cx="-38" cy="-34" r="3" fill="#ffffff" opacity="0.6"/>
+<path d="M-23-24Q-16-16-9-24M9-24Q16-16 23-24" fill="none" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+</g>
+<g class="ft-t" fill="#ffffff">
+<text class="ft-z" x="172" y="86" font-size="22">Z</text>
+<text class="ft-z ft-z2" x="194" y="64" font-size="26">Z</text>
+<text class="ft-z ft-z3" x="220" y="42" font-size="30">Z</text>
+</g>
+<text class="ft-t" x="290" y="84" font-size="30" fill="#ffffff">DZIĘKI ZA ODWIEDZINY</text>
+<text class="ft-t" x="290" y="124" font-size="24" fill="#9e6bff">347AZA · JANEK</text>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 44" role="img" aria-label="Ozdobny separator: łańcuch z gwiazdą pośrodku">
+<title>Separator z łańcucha</title>
+<style>
+.dv-run{animation:dv-run 6s linear infinite}
+.dv-star{transform-box:fill-box;transform-origin:50% 50%;animation:dv-spin 12s ease-in-out infinite}
+.dv-tw{transform-box:fill-box;transform-origin:50% 50%;animation:dv-tw 4s ease-in-out infinite}
+@keyframes dv-run{0%{stroke-dashoffset:140}75%,100%{stroke-dashoffset:-850}}
+@keyframes dv-spin{0%{transform:rotate(0deg) scale(1)}50%{transform:rotate(90deg) scale(1.25)}100%{transform:rotate(180deg) scale(1)}}
+@keyframes dv-tw{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.7);opacity:.45}}
+@media (prefers-reduced-motion: reduce){*{animation:none !important}}
+</style>
+<defs>
+<pattern id="dv-link" width="34" height="44" patternUnits="userSpaceOnUse">
+<g fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round">
+<ellipse cx="17" cy="22" rx="10" ry="6"/>
+<path d="M0 22H10M24 22H34" stroke-width="3.5"/>
+</g>
+</pattern>
+<mask id="dv-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="850" height="44">
+<rect x="0" y="0" width="374" height="44" fill="url(#dv-link)"/>
+<rect x="476" y="0" width="374" height="44" fill="url(#dv-link)"/>
+</mask>
+</defs>
+<g mask="url(#dv-mask)">
+<rect x="0" y="0" width="850" height="44" fill="#9e6bff" opacity="0.5"/>
+<path class="dv-run" d="M0 22H850" fill="none" stroke="#9e6bff" stroke-width="44" stroke-dasharray="140 850" stroke-dashoffset="-120"/>
+</g>
+<g fill="#9e6bff">
+<g transform="translate(425 22) scale(1.5)"><path class="dv-star" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z"/></g>
+<g transform="translate(392 22) scale(0.5)"><path class="dv-tw" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z"/></g>
+<g transform="translate(458 22) scale(0.5)"><path class="dv-tw" style="animation-delay:-2s" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z"/></g>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 130" role="img" aria-label="Komunikacja myślowa: Discord, nick deadlyfists">
+  <title>Kontakt na Discordzie: deadlyfists</title>
+  <style>
+    .dc-t { font-family: "Segoe UI", system-ui, -apple-system, "Noto Sans", "DejaVu Sans", Arial, sans-serif; font-weight: 700; letter-spacing: 2px; }
+    .dc-k { font-size: 22px; letter-spacing: 3px; fill: #9e6bff; }
+    .dc-h { font-size: 34px; letter-spacing: 3px; fill: #ffffff; }
+    .dc-n { font-size: 30px; font-weight: 600; fill: #ffffff; }
+    .dc-ring { transform-box: fill-box; transform-origin: 50% 50%; animation: dc-pulse 3.2s ease-in-out infinite; }
+    .dc-star { transform-box: fill-box; transform-origin: 50% 50%; animation: dc-twinkle 3.6s ease-in-out infinite; }
+    .dc-slime { transform-box: fill-box; transform-origin: 50% 100%; animation: dc-sway 5s ease-in-out infinite; }
+    .dc-eyes { transform-box: fill-box; transform-origin: 50% 50%; animation: dc-blink 4s linear infinite; }
+    .dc-run { animation: dc-run 7s linear infinite; }
+    @keyframes dc-pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.16); opacity: 0.35; }
+    }
+    @keyframes dc-twinkle {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(0.65); opacity: 0.45; }
+    }
+    @keyframes dc-sway {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(4deg); }
+    }
+    @keyframes dc-blink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      95%, 97% { transform: scaleY(0.1); }
+    }
+    @keyframes dc-run {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -100; }
+    }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <defs>
+    <clipPath id="dc-clip-panel"><rect x="3" y="3" width="844" height="124" rx="13"/></clipPath>
+  </defs>
+  <rect x="2" y="2" width="846" height="126" rx="14" fill="#000000"/>
+
+  <g clip-path="url(#dc-clip-panel)">
+    <g transform="translate(748 134)">
+      <g class="dc-slime">
+        <path d="M-60 0C-60-50-30-78 0-78C30-78 60-50 60 0C60 14 40 20 0 20C-40 20-60 14-60 0Z" fill="#9e6bff" fill-opacity="0.85" stroke="#9e6bff" stroke-width="3"/>
+        <ellipse cx="-24" cy="-50" rx="12" ry="6" transform="rotate(-30 -24 -50)" fill="#ffffff" opacity="0.9"/>
+        <circle cx="-38" cy="-34" r="3" fill="#ffffff" opacity="0.6"/>
+        <g class="dc-eyes">
+          <ellipse cx="-16" cy="-24" rx="5" ry="9" fill="#000000"/>
+          <ellipse cx="16" cy="-24" rx="5" ry="9" fill="#000000"/>
+          <circle cx="-15" cy="-29" r="1.6" fill="#ffffff"/>
+          <circle cx="17" cy="-29" r="1.6" fill="#ffffff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="846" height="126" rx="14" fill="none" stroke="#9e6bff" stroke-width="2"/>
+  <rect class="dc-run" x="2" y="2" width="846" height="126" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="2" stroke-linecap="round" pathLength="100" stroke-dasharray="10 90"/>
+
+  <circle cx="72" cy="65" r="44" fill="#9e6bff" fill-opacity="0.2"/>
+  <circle class="dc-ring" cx="72" cy="65" r="44" fill="none" stroke="#9e6bff" stroke-width="3"/>
+  <g transform="translate(40 33) scale(2.6667)">
+    <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z" fill="#ffffff"/>
+  </g>
+
+  <text class="dc-t dc-k" x="140" y="48">KOMUNIKACJA MYŚLOWA</text>
+  <text class="dc-t dc-h" x="140" y="96">DISCORD</text>
+  <g transform="translate(348 84)"><path class="dc-star" d="M0-10L2.5-2.5L10 0L2.5 2.5L0 10L-2.5 2.5L-10 0L-2.5-2.5Z" fill="#9e6bff"/></g>
+  <text class="dc-t dc-n" x="374" y="96">deadlyfists</text>
+</svg>
