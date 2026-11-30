@@ -1,11 +1,4 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-static.png">
-    <img src="assets/banner.gif" width="100%" alt="Baner 347Aza: czarno-biała grafika w stylu mangi z napisem 347Aza">
-  </picture>
-</p>
-
-<p align="center">
   <img src="assets/header.svg" width="100%" alt="347Aza, Janek, 21 lat. Twórca botów Discord, administrator społeczności, grafika i montaż, modele do Minecrafta.">
 </p>
 
