@@ -6,7 +6,7 @@
   <a href="https://347aza.pl"><img src="assets/portfolio.svg" width="100%" alt="Portfolio: 347aza.pl"></a>
 </p>
 
-<p align="center"><a href="https://347aza.pl"><img src="assets/discord.svg" width="100%" alt="Discord: 347Aza, @deadlyfists"></a></p>
+<p align="center"><a href="https://347aza.pl"><img src="assets/discord.svg" width="100%" alt="Discord: 347Aza, @deadlyfists, online. Developer, admin team lead, community architect at Fanth."></a></p>
 
 <p align="center"><a href="https://347aza.pl"><img src="assets/spotify.svg" width="100%" alt="Spotify: now playing on 347aza.pl"></a></p>
 

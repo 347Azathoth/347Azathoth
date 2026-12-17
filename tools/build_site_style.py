@@ -156,26 +156,35 @@ for f in ["hero", "portfolio", "divider"]:
 
 # ---------- karty Discord + Spotify w ramce player-frame z paczki ----------
 def uisvg(n): return "data:image/svg+xml;base64," + base64.b64encode((UI / n).read_bytes()).decode()
-def card(h, inner, label, css=""):
-    body = (f'<image href="{uisvg("player-frame.svg")}" x="8" y="8" width="{W-16}" height="{h-16}" preserveAspectRatio="none" opacity=".55"/>'
-            f'<image href="{uisvg("card-corner.svg")}" x="{W-58}" y="14" width="40" height="40" opacity=".45"/>' + inner)
+def tint(n, col):
+    raw = (UI / n).read_text(encoding="utf-8")
+    for c in ("#c7c7ce", "#ffffff", "#eee", "#fafafa"): raw = raw.replace(c, col)
+    return "data:image/svg+xml;base64," + base64.b64encode(raw.encode()).decode()
+def card(h, inner, label, css="", col=None):
+    glow = (f'<defs><linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="{col}" stop-opacity=".22"/><stop offset=".6" stop-color="{col}" stop-opacity=".04"/></linearGradient></defs>'
+            f'<rect width="{W}" height="{h}" fill="url(#tg)"/>') if col else ""
+    body = (glow + f'<image href="{tint("player-frame.svg", col) if col else uisvg("player-frame.svg")}" x="8" y="8" width="{W-16}" height="{h-16}" preserveAspectRatio="none" opacity=".8"/>'
+            f'<image href="{tint("card-corner.svg", col) if col else uisvg("card-corner.svg")}" x="{W-58}" y="14" width="40" height="40" opacity=".7"/>' + inner)
     return frame(h, body, label, css)
 AV = IMG / "avatar.webp"
 inner = (f'<defs><clipPath id="av"><rect x="40" y="40" width="80" height="80" rx="16"/></clipPath></defs>'
          f'<image href="{b64(AV,(160,160))}" x="40" y="40" width="80" height="80" clip-path="url(#av)"/>'
-         f'<circle cx="116" cy="116" r="9" fill="{BG}"/><circle cx="116" cy="116" r="6" fill="#3ddc84"/>'
-         f'<image href="{uisvg("discord.svg")}" x="148" y="44" width="16" height="16" opacity=".7"/>'
-         f'<text x="172" y="57" class="m" font-size="12" fill="#8b9cff">discord</text>'
+         f'<circle cx="116" cy="116" r="9" fill="{BG}"/><circle cx="116" cy="116" r="6" fill="#23A55A"/>'
+         f'<image href="{tint("discord.svg","#5865F2")}" x="148" y="44" width="16" height="16"/>'
+         f'<text x="172" y="57" class="m" font-size="12" fill="#8b95f7">discord · online</text>'
          f'<text x="148" y="92" class="s t1" font-size="24" font-weight="500">347Aza</text>'
-         f'<text x="148" y="116" class="m t2" font-size="14">@deadlyfists</text>')
-(OUT / "discord.svg").write_text(card(160, inner, "Discord: 347Aza, @deadlyfists"), encoding="utf-8")
+         f'<text x="148" y="116" class="m t2" font-size="14">@deadlyfists</text>'
+         f'<rect x="148" y="132" width="640" height="1" fill="#5865F2" opacity=".35"/>'
+         f'<text x="148" y="160" class="s t1" font-size="14">Developer · admin team lead · community architect at Fanth.</text>'
+         f'<text x="148" y="182" class="s t2" font-size="14">Builds bots, panels and sites for communities. Main skill: Python.</text>')
+(OUT / "discord.svg").write_text(card(220, inner, "Discord: 347Aza, @deadlyfists, online. Developer, admin team lead, community architect at Fanth.", col="#5865F2"), encoding="utf-8")
 inner = (f'<image href="{uisvg("vinyl.svg")}" x="40" y="30" width="96" height="96" style="animation:spin 8s linear infinite;transform-box:fill-box;transform-origin:center"/>'
-         f'<image href="{uisvg("spotify.svg")}" x="160" y="40" width="16" height="16" opacity=".7"/>'
+         f'<image href="{tint("spotify.svg","#1DB954")}" x="160" y="40" width="16" height="16"/>'
          f'<text x="184" y="53" class="m" font-size="12" fill="#1db954">spotify</text>'
          f'<text x="160" y="86" class="s t1" font-size="20" font-weight="500">Now playing on 347aza.pl</text>'
          f'<text x="160" y="108" class="m t2" font-size="13">live track on the portfolio</text>'
          f'<rect x="160" y="122" width="400" height="3" rx="2" fill="{DEEP}"/>'
          f'<rect x="160" y="122" width="400" height="3" rx="2" fill="#1db954" style="animation:bar 6s linear infinite;transform-origin:160px 0"/>')
 (OUT / "spotify.svg").write_text(card(156, inner, "Spotify: now playing on 347aza.pl",
-    "@keyframes spin{to{transform:rotate(360deg)}}@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}"), encoding="utf-8")
+    "@keyframes spin{to{transform:rotate(360deg)}}@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}", col="#1DB954"), encoding="utf-8")
 print("cards ok")
