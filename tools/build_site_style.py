@@ -73,7 +73,7 @@ shade = f'''<defs><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-co
 <linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="{BG}" stop-opacity="0"/><stop offset="1" stop-color="{BG}"/></linearGradient></defs>
 <rect width="{W}" height="{H}" fill="url(#sh)"/><rect width="{W}" height="{H}" fill="url(#sv)"/>'''
 hero_body = "".join(imgs) + shade + f'''
-<text x="32" y="300" class="m t2" font-size="15"><tspan class="ac">$ </tspan>programmer · community manager · gfx & video · minecraft models<tspan class="caret t2">▍</tspan></text>'''
+<text x="32" y="300" class="m t2" font-size="15"><tspan class="ac">$ </tspan>programmer · community manager · gfx &amp; video · minecraft models<tspan class="caret t2">▍</tspan></text>'''
 (OUT / "hero.svg").write_text(frame(H, hero_body, "347Aza banner. Programmer, community manager, graphics and video editing, Minecraft models.", hero_css), encoding="utf-8")
 
 # ---------- about / status ----------
@@ -90,7 +90,7 @@ body += f'<circle cx="171" cy="{124+5*28-5}" r="3.5" fill="#3ddc84"><animate att
 # ---------- skills: kafelki jak na stronie ----------
 ICONS = ROOT / "tools" / "icons"
 groups = [("languages", ["python", "javascript", "typescript", "html5", "css3", "php"]),
-          ("data & hosting", ["mysql", "mariadb", "pterodactyl", "discord"]),
+          ("data &amp; hosting", ["mysql", "mariadb", "pterodactyl", "discord"]),
           ("tools", ["photoshop", "aftereffects", "premierepro", "blockbench"])]
 NAMES = {"python": "Python", "javascript": "JavaScript", "typescript": "TypeScript", "html5": "HTML5", "css3": "CSS",
          "php": "PHP", "mysql": "MySQL", "mariadb": "MariaDB", "pterodactyl": "Pterodactyl", "discord": "discord.js",
