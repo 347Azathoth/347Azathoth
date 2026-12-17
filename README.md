@@ -6,6 +6,10 @@
   <a href="https://347aza.pl"><img src="assets/portfolio.svg" width="100%" alt="Portfolio: 347aza.pl"></a>
 </p>
 
+<p align="center"><a href="https://347aza.pl"><img src="assets/discord.svg" width="100%" alt="Discord: 347Aza, @deadlyfists"></a></p>
+
+<p align="center"><a href="https://347aza.pl"><img src="assets/spotify.svg" width="100%" alt="Spotify: now playing on 347aza.pl"></a></p>
+
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 <p align="center"><img src="assets/about.svg" width="100%" alt="About: 347Aza, Janek, 21. Developer, admin team lead, community architect at Fanth. Main skill Python. Open to projects."></p>
