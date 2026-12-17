@@ -1,0 +1,65 @@
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="347Aza, Janek, age 21. Programmer, community manager, graphics and video editing, Minecraft models.">
+</p>
+
+<p align="center">
+  <img src="assets/world-voice.svg" width="100%" alt="World Voice: Notice. New visitor detected. Programmer and community manager. Unique skill: Python.">
+</p>
+
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## ꜱᴛᴀᴛᴜꜱ
+
+<p align="center">
+  <img src="assets/status.svg" width="100%" alt="Status window. Name: 347Aza (Janek). Race: slime programmer. Class: programmer and community manager. Main skill: Python. Level: 21.">
+</p>
+
+<p align="center">
+  <img src="assets/discord-card.svg" width="100%" alt="Discord: deadlyfists">
+</p>
+
+<p align="center">ᴅɪꜱᴄᴏʀᴅ: <code>deadlyfists</code></p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## ꜱᴋɪʟʟꜱ
+
+<p align="center">
+  <img src="assets/skills.svg" width="100%" alt="Skills. Unique skill: Python. Languages: JavaScript, TypeScript, HTML5, CSS, PHP. Databases and hosting: MySQL, MariaDB, Pterodactyl.">
+</p>
+
+## ᴛᴏᴏʟꜱ
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools: Photoshop, After Effects, Premiere Pro, Blockbench.">
+</p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## ꜱᴜᴍᴍᴏɴᴇᴅ ꜱᴇʀᴠᴀɴᴛꜱ
+
+<p align="center">
+  <img src="assets/bots.svg" width="100%" alt="Discord bots I built or co-created: Hacal - Przystanek Melancholia, 347, Veldoa, HodowlaRP, Krul Tepes, Parrot.">
+</p>
+
+## ɢᴜɪʟᴅꜱ
+
+<p align="center">
+  <img src="assets/guilds.svg" width="100%" alt="Fanth sp. z o.o., HodowlaRP (developer), Fantasium (board member), NaszeAnime (administrator).">
+</p>
+
+<p align="center">
+  <a href="https://fanth.pl">ꜰᴀɴᴛʜ</a> ·
+  <a href="https://hodowlarp.pl">ʜᴏᴅᴏᴡʟᴀʀᴘ</a> ·
+  <a href="https://fantasium.pl">ꜰᴀɴᴛᴀꜱɪᴜᴍ</a> ·
+  <a href="https://naszeanime.pl">ɴᴀꜱᴢᴇᴀɴɪᴍᴇ</a>
+</p>
+
+<p align="center">ᴄᴏɴᴛᴀᴄᴛ: <a href="mailto:347aza@fanth.pl">347aza@fanth.pl</a></p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Thanks for visiting. 347Aza, Janek.">
+</p>
+
+<p align="center"><sub>ᴠɪʙᴇ ɪɴꜱᴘɪʀᴇᴅ ʙʏ That Time I Got Reincarnated as a Slime. ᴀ ꜰᴀɴ ᴘʀᴏᴊᴇᴄᴛ, ᴛʜᴇ ᴘᴀɴᴇʟꜱ ᴀɴᴅ ᴛʜᴇ ꜱʟɪᴍᴇ ᴀʀᴇ ᴍʏ ᴏᴡɴ.<br>ᴛᴇᴄʜɴᴏʟᴏɢʏ ᴀɴᴅ ꜱɪᴛᴇ ʟᴏɢᴏꜱ ᴀʀᴇ ᴛʀᴀᴅᴇᴍᴀʀᴋꜱ ᴏꜰ ᴛʜᴇɪʀ ᴏᴡɴᴇʀꜱ ᴀɴᴅ ᴏɴʟʏ ꜱʜᴏᴡ ᴡʜᴀᴛ ɪ ᴜꜱᴇ ᴀɴᴅ ᴡʜᴇʀᴇ ɪ ᴡᴏʀᴋ.</sub></p>
