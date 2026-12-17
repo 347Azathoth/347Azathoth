@@ -101,7 +101,11 @@ for gname, items in groups:
     y += 16
     for i, k in enumerate(items):
         x = 32 + i * 132
-        ic = base64.b64encode((ICONS / f"{k}.svg").read_bytes()).decode()
+        raw = (ICONS / f"{k}.svg").read_text(encoding="utf-8")
+        raw = raw.replace("#00618A", "#4fa3d1").replace("#003545", "#c49a6c")
+        if "fill=" not in raw and "fill:" not in raw:
+            raw = raw.replace("<svg", f'<svg fill="{T1}"', 1)
+        ic = base64.b64encode(raw.encode()).decode()
         hl = ' stroke="' + ACC + '" stroke-opacity=".6"' if k == "python" else f' stroke="{LINE}"'
         body += (f'<rect x="{x}" y="{y}" width="124" height="40" rx="10" fill="{DEEP}"{hl}/>'
                  f'<image href="data:image/svg+xml;base64,{ic}" x="{x+12}" y="{y+11}" width="18" height="18"/>'
