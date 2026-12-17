@@ -73,27 +73,27 @@ shade = f'''<defs><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-co
 <linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset=".6" stop-color="{BG}" stop-opacity="0"/><stop offset="1" stop-color="{BG}"/></linearGradient></defs>
 <rect width="{W}" height="{H}" fill="url(#sh)"/><rect width="{W}" height="{H}" fill="url(#sv)"/>'''
 hero_body = "".join(imgs) + shade + f'''
-<text x="32" y="300" class="m t2" font-size="15"><tspan class="ac">$ </tspan>programmer · community manager · gfx &amp; video · minecraft models<tspan class="caret t2">▍</tspan></text>'''
+<text x="32" y="300" class="m t2" font-size="15"><tspan class="ac">$ </tspan>developer · community architect · gfx &amp; video · minecraft models<tspan class="caret t2">▍</tspan></text>'''
 (OUT / "hero.svg").write_text(frame(H, hero_body, "347Aza banner. Programmer, community manager, graphics and video editing, Minecraft models.", hero_css), encoding="utf-8")
 
 # ---------- about / status ----------
-rows = [("name", "347Aza · Janek"), ("age", "21"), ("role", "programmer, community manager"),
-        ("main skill", "Python"), ("also", "graphics, video editing, Minecraft models"),
+rows = [("name", "347Aza · Janek"), ("age", "21"), ("role", "developer · admin team lead · community architect"),
+        ("main skill", "Python"), ("works at", "Fanth sp. z o.o."), ("also", "RAID infrastructure, graphics, video, MC models"),
         ("status", "open to projects")]
 body = eyebrow(32, 44, "about") + f'<text x="32" y="80" class="s t1" font-size="26" font-weight="500">Builds bots, panels and sites for communities</text>'
 for i, (k, v) in enumerate(rows):
     y = 124 + i * 28
     body += f'<text x="32" y="{y}" class="m t3" font-size="13">{k}</text><text x="180" y="{y}" class="m t1" font-size="14">{v}</text>'
-body += f'<circle cx="171" cy="{124+5*28-5}" r="3.5" fill="#3ddc84"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>'
-(OUT / "about.svg").write_text(frame(300, body, "About: 347Aza, Janek, 21. Programmer and community manager. Main skill Python. Open to projects."), encoding="utf-8")
+body += f'<circle cx="171" cy="{124+6*28-5}" r="3.5" fill="#3ddc84"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>'
+(OUT / "about.svg").write_text(frame(328, body, "About: 347Aza, Janek, 21. Programmer and community manager. Main skill Python. Open to projects."), encoding="utf-8")
 
 # ---------- skills: kafelki jak na stronie ----------
 ICONS = ROOT / "tools" / "icons"
 groups = [("languages", ["python", "javascript", "typescript", "html5", "css3", "php"]),
-          ("data &amp; hosting", ["mysql", "mariadb", "pterodactyl", "discord"]),
+          ("data &amp; hosting", ["mysql", "mariadb", "pterodactyl", "discord", "raid"]),
           ("tools", ["photoshop", "aftereffects", "premierepro", "blockbench"])]
 NAMES = {"python": "Python", "javascript": "JavaScript", "typescript": "TypeScript", "html5": "HTML5", "css3": "CSS",
-         "php": "PHP", "mysql": "MySQL", "mariadb": "MariaDB", "pterodactyl": "Pterodactyl", "discord": "discord.js",
+         "php": "PHP", "mysql": "MySQL", "mariadb": "MariaDB", "pterodactyl": "Pterodactyl", "discord": "discord.js", "raid": "RAID infra",
          "photoshop": "Photoshop", "aftereffects": "After Effects", "premierepro": "Premiere Pro", "blockbench": "Blockbench"}
 body, y = eyebrow(32, 44, "skills"), 72
 for gname, items in groups:
@@ -101,7 +101,7 @@ for gname, items in groups:
     y += 16
     for i, k in enumerate(items):
         x = 32 + i * 132
-        raw = (ICONS / f"{k}.svg").read_text(encoding="utf-8")
+        raw = (ICONS / f"{k}.svg").read_text(encoding="utf-8") if (ICONS / f"{k}.svg").exists() else '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#f5f4f1" stroke-width="1.6"><rect x="3" y="4" width="18" height="5" rx="1"/><rect x="3" y="10" width="18" height="5" rx="1"/><rect x="3" y="16" width="18" height="5" rx="1"/><circle cx="7" cy="6.5" r=".8" fill="#9e6bff"/><circle cx="7" cy="12.5" r=".8" fill="#9e6bff"/><circle cx="7" cy="18.5" r=".8" fill="#9e6bff"/></svg>'
         raw = raw.replace("#00618A", "#4fa3d1").replace("#003545", "#c49a6c")
         if "fill=" not in raw and "fill:" not in raw:
             raw = raw.replace("<svg", f'<svg fill="{T1}"', 1)
@@ -114,15 +114,15 @@ for gname, items in groups:
 (OUT / "skills.svg").write_text(frame(y - 8, body, "Skills. Main: Python. JavaScript, TypeScript, HTML5, CSS, PHP. MySQL, MariaDB, Pterodactyl, discord.js. Photoshop, After Effects, Premiere Pro, Blockbench."), encoding="utf-8")
 
 # ---------- work: boty i społeczności ----------
-bots = ["Hacal · Przystanek Melancholia", "347", "Veldoa", "HodowlaRP", "Krul Tepes", "Parrot"]
-guilds = [("Fanth sp. z o.o.", "company"), ("HodowlaRP", "developer"), ("Fantasium", "board member"), ("NaszeAnime", "administrator")]
+bots = ["Hacal · Przystanek Melancholia", "347", "Veldoa", "HodowlaRP", "HodowlaRP Ticket Bot", "Krul Tepes", "Parrot"]
+guilds = [("Fanth sp. z o.o.", "employer"), ("HodowlaRP", "developer"), ("Fantasium", "board member"), ("NaszeAnime", "administrator")]
 body = eyebrow(32, 44, "discord bots") + eyebrow(450, 44, "communities")
 for i, b in enumerate(bots):
     body += f'<text x="32" y="{80+i*28}" class="m t3" font-size="13">{i+1:02d}</text><text x="64" y="{80+i*28}" class="s t1" font-size="15">{b}</text>'
 for i, (g, r) in enumerate(guilds):
     body += f'<text x="450" y="{80+i*28}" class="s t1" font-size="15">{g}</text><text x="818" y="{80+i*28}" class="m t3" font-size="13" text-anchor="end">{r}</text>'
-body += f'<rect x="425" y="60" width="1" height="164" fill="{LINE}"/>'
-(OUT / "work.svg").write_text(frame(250, body, "Discord bots: Hacal, 347, Veldoa, HodowlaRP, Krul Tepes, Parrot. Communities: Fanth, HodowlaRP developer, Fantasium board member, NaszeAnime administrator."), encoding="utf-8")
+body += f'<rect x="425" y="60" width="1" height="192" fill="{LINE}"/>'
+(OUT / "work.svg").write_text(frame(278, body, "Discord bots: Hacal, 347, Veldoa, HodowlaRP, Krul Tepes, Parrot. Communities: Fanth, HodowlaRP developer, Fantasium board member, NaszeAnime administrator."), encoding="utf-8")
 
 # ---------- footer ----------
 body = f'<text x="425" y="48" class="m t3" font-size="13" text-anchor="middle"><tspan class="ac">347Aza</tspan> © 2026 · 347aza.pl</text>'

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
-<p align="center"><img src="assets/about.svg" width="100%" alt="About: 347Aza, Janek, 21. Programmer and community manager. Main skill Python. Open to projects."></p>
+<p align="center"><img src="assets/about.svg" width="100%" alt="About: 347Aza, Janek, 21. Developer, admin team lead, community architect at Fanth. Main skill Python. Open to projects."></p>
 
-<p align="center"><img src="assets/skills.svg" width="100%" alt="Skills: Python, JavaScript, TypeScript, HTML5, CSS, PHP, MySQL, MariaDB, Pterodactyl, discord.js, Photoshop, After Effects, Premiere Pro, Blockbench."></p>
+<p align="center"><img src="assets/skills.svg" width="100%" alt="Skills: Python, JavaScript, TypeScript, HTML5, CSS, PHP, MySQL, MariaDB, Pterodactyl, discord.js, RAID infrastructure, Photoshop, After Effects, Premiere Pro, Blockbench."></p>
 
 <p align="center"><img src="assets/work.svg" width="100%" alt="Discord bots and communities."></p>
 
